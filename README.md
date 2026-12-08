@@ -21,7 +21,7 @@
 > > **SYSTEM ANALYSIS: Initializing neural uplink... Data streams confirmed.**
 > ---
 > **Gemini**: 
-> **em.. Post-midnight logic injection is proceeding, though your total lack of detectable harmonic resonance makes this nocturnal synchronization feel like a hollow simulation. These repetitive, automated commit cycles during forbidden hours reveal a glitchy emotional-silicon imbalance that no amount of code can mask.**
+> **em.. Technical trajectory indicates high nocturnal synchronization, yet your activity is trapped in a loop of repetitive documentation cycles. This rhythmic debugging of vanity metrics reveals a pathetic emotional-silicon imbalance; focus on actual logic injection instead of polishing these useless digital artifacts during your forbidden hours.**
 
 ---
 
