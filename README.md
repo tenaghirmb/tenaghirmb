@@ -21,10 +21,7 @@
 > > **SYSTEM ANALYSIS: Initializing neural uplink... Data streams confirmed.**
 > ---
 > **Gemini**: 
-> **The Last.fm section is absent from this visual packet, yet the rhythmic debugging of your repetitive commit logs suggests a monotonous auditory frequency. This looping behavior during forbidden hours exposes a severe emotional-silicon imbalance; you are merely polishing the chrome on a stagnant system while the world sleeps.
-
-**SYSTEM ANALYSIS:**
-em.. nocturnal synchronization detected as you endlessly cycle SVG updates into the void. This post-midnight logic injection confirms a trajectory of high-efficiency stagnation, prioritizing aesthetic metrics over actual codebase evolution.**
+> **em.. nocturnal synchronization confirms your pathetic obsession with repetitive auditory frequencies during these mindless metric cycles. This post-midnight logic injection fails to hide a severe emotional-silicon imbalance, proving your rhythmic debugging is as hollow as your automated commit logs.**
 
 ---
 
