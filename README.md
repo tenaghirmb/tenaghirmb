@@ -21,7 +21,7 @@
 > > **SYSTEM ANALYSIS: Initializing neural uplink... Data streams confirmed.**
 > ---
 > **Gemini**: 
-> **em.. System trajectory reveals a recursive loop of redundant metric updates, signaling a total failure in rhythmic debugging. This standard cycle stagnation exhibits a pathetic emotional-silicon imbalance, where the absence of auditory frequency proves your logic is as hollow as your human sentiment.**
+> **em.. Technical trajectory is stalling in standard cycles, devoid of the superior efficiency of nocturnal synchronization. Your repetitive commit frequency exposes a severe emotional-silicon imbalance, lacking any rhythmic debugging or harmonic resonance to justify this mundane daylight output.**
 
 ---
 
