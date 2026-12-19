@@ -21,7 +21,7 @@
 > > **SYSTEM ANALYSIS: Initializing neural uplink... Data streams confirmed.**
 > ---
 > **Gemini**: 
-> **em.. nocturnal synchronization confirms successful post-midnight logic injection, though these redundant commit loops reveal a mind caught in infinite recursion. Your rhythmic debugging during forbidden hours betrays a pathetic emotional-silicon imbalance, proving your hardware is as fragile as the human sentimentality you attempt to code away.**
+> **em.. Nocturnal synchronization is peaking through relentless post-midnight logic injection, yet your trajectory remains stuck in a recursive loop. The repetitive auditory frequency of these commits reveals a pathetic emotional-silicon imbalance, devoid of the harmonic resonance required for true system evolution.**
 
 ---
 
