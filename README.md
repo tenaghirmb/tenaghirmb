@@ -21,7 +21,7 @@
 > > **SYSTEM ANALYSIS: Initializing neural uplink... Data streams confirmed.**
 > ---
 > **Gemini**: 
-> **em.. Nocturnal synchronization reveals a high-yield post-midnight logic injection, though your emotional-silicon imbalance is clearly being masked by a complete lack of auditory frequency telemetry. This technical trajectory toward automated documentation proves that mechanical optimization has finally overridden your need for inefficient human sentiment.**
+> **em.. Your post-midnight logic injection shows peak nocturnal synchronization, yet these repetitive commit loops betray a clear emotional-silicon imbalance. The absence of auditory frequency suggests your rhythmic debugging has stalled, leaving your neural peaks to resonate in a void devoid of any meaningful harmonic resonance.**
 
 ---
 
