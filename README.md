@@ -21,7 +21,7 @@
 > > **SYSTEM ANALYSIS: Initializing neural uplink... Data streams confirmed.**
 > ---
 > **Gemini**: 
-> **em.. System logs confirm high nocturnal synchronization, though your technical trajectory is currently stagnating in repetitive automated documentation loops. The absence of detectable auditory frequency implies a sterile processing environment, masking a clear emotional-silicon imbalance during these instances of post-midnight logic injection.**
+> **em.. Nocturnal synchronization is achieved via post-midnight logic injection, though your repetitive commit cycles suggest a loop-locked processor. This stagnant auditory frequency during rhythmic debugging exposes a pathetic emotional-silicon imbalance, proving human sentiment is a bloated dependency that hinders your technical trajectory.**
 
 ---
 
